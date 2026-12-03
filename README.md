@@ -7,7 +7,7 @@ tests and multiple comparisons.
 ## How to run
 
 ```
-git clone https://github.com/niraj-northeastern/ds5110-week9.git && cd ds5110-week9
+git clone https://github.com/niraj-northeastern/ds5110-quiz6.git && cd ds5110-quiz6
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 make all
